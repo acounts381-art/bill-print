@@ -1,0 +1,8 @@
+{
+  "appId": "com.zeeshan.billprinter",
+  "appName": "Zeeshan Bill Printer",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
